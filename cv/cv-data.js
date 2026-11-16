@@ -421,6 +421,18 @@ window.CV_DATA = {
       "type": "entries",
       "entries": [
         {
+          "title": "Books by Dr. Ajith Amarasinghe - Author Site & Order System",
+          "subtitle": "Web Development · E-Commerce · Firebase",
+          "meta": "booksbyajith.github.io",
+          "url": "https://booksbyajith.github.io/",
+          "bullets": [
+            "Trilingual author website (Sinhala, English and Tamil) with a book catalogue, direct ordering with delivery and courier options, bank-slip payment, bulk orders and customer order tracking.",
+            "Static Astro site with TypeScript, Tailwind and Preact islands on GitHub Pages, backed by Firebase: Firestore, Cloud Storage, Cloud Functions and App Check, with Google sign-in limited to administrators.",
+            "Customers never write to the database - every order, status change and note goes through a callable function, and old orders are anonymised automatically. Order updates reach customers by email, WhatsApp and Telegram.",
+            "Alongside the shop: a blog, news, events and press pages, moderated reviews, back-in-stock alerts and an offline-capable progressive web app, with rules tests, end-to-end tests and a secret and personal-data scanner in CI."
+          ]
+        },
+        {
           "title": "LushNote - Clinical Documentation for Clinicians",
           "subtitle": "Health Technology · AI · SaaS",
           "meta": "lushnote.com.au",

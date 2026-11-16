@@ -551,6 +551,14 @@
   /* ── Default data ─────────────────────────── */
   const DEFAULT_PROJECTS = [
     {
+        "id": 21,
+        "title": "Books by Dr. Ajith Amarasinghe - Author Site & Order System",
+        "description": "A trilingual author website (Sinhala, English and Tamil) with a book catalogue, direct ordering with delivery and courier options, bank-slip payment, bulk orders and customer order tracking. Built as a static Astro site with TypeScript, Tailwind and Preact islands on GitHub Pages, backed by Firebase: Firestore, Cloud Storage, Cloud Functions and App Check, with Google sign-in limited to administrators. Customers never write to the database - every order, status change and note goes through a callable function, and old orders are anonymised automatically. Order updates reach customers by email, WhatsApp and Telegram, alongside a blog, news, events and press pages, moderated reviews, back-in-stock alerts and an offline-capable progressive web app.",
+        "category": "Web Development / E-Commerce",
+        "projectUrl": "https://booksbyajith.github.io/",
+        "snapshots": []
+    },
+    {
         "id": 17,
         "title": "LushNote - Clinical Documentation Tool",
         "description": "A clinical documentation product used by registered clinicians across private practice, hospital, community mental health and telehealth settings, live at lushnote.com.au. It turns consultations into structured notes, letters and forms, cutting the paperwork around each appointment. Built solo end to end: Next.js and TypeScript, Firebase authentication and Firestore, serverless API routes, an AI layer with automatic provider fallback, and subscription billing with card and Australian direct debit. Privacy first by design and built to the Privacy Act 1988 (Cth) and the Australian Privacy Principles.",
@@ -718,7 +726,7 @@
   const VERSION_KEY    = 'himate_projects_version';
   // Bump this (here and in index.html) whenever DEFAULT_PROJECTS changes, so
   // browsers holding an older edited copy fall back to the new built-in list.
-  const DATA_VERSION   = '2026-09-22';
+  const DATA_VERSION   = '2026-11-16';
 
   /* ── State ── */
   function loadProjects() {
