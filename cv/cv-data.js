@@ -497,35 +497,32 @@ window.CV_DATA = {
           "url": "https://civilaviationauthoritylk.github.io/drone-license-verification/"
         },
         {
-          "title": "AWH Roster Management Tool",
+          "title": "Clinical Roster Management Tool",
           "subtitle": "Healthcare · Workforce Management",
-          "meta": "iamarasinghe96.github.io/awhroster",
+          "meta": "Medicine department rosters, leave and shift swaps",
           "bullets": [
-            "Web-based roster and leave planner for the medicine department at Albury Wodonga Health.",
+            "Web-based roster and leave planner for the medicine department of a regional health service.",
             "Visual interface for rosters, leave and complex scheduling scenarios; doctors sync rosters to personal calendars and receive automatic change notifications.",
-            "Integrated automated shift exchange workflow removes manual back-and-forth. In discussion with senior management for rollout across both Albury and Wodonga campuses."
-          ],
-          "url": "https://iamarasinghe96.github.io/awhroster/admin/"
+            "Integrated automated shift exchange workflow removes manual back-and-forth. In discussion with senior management for rollout across the service's hospital campuses."
+          ]
         },
         {
-          "title": "My AWH - Referral Letter Generator",
+          "title": "Clinical Referral Letter Generator",
           "subtitle": "Healthcare · Process Automation",
-          "meta": "iamarasinghe96.github.io/myawh",
+          "meta": "Patient admissions and referral letters",
           "bullets": [
-            "AI-powered patient admission database and referral letter generator for doctors at Albury Wodonga Health.",
+            "AI-powered patient admission database and referral letter generator for doctors at a regional health service.",
             "Reduces manual inefficiency in patient management and addresses resource constraints in the department."
-          ],
-          "url": "https://iamarasinghe96.github.io/myawh/"
+          ]
         },
         {
-          "title": "AWHi - Patient Information Centre",
+          "title": "Patient Information Centre",
           "subtitle": "Healthcare · Patient Communication",
-          "meta": "iamarasinghe96.github.io/AWHi",
+          "meta": "Post-surgery patient guidance",
           "bullets": [
             "Patient information portal supporting post-surgery care and guidance for patients who have recently completed surgical procedures.",
             "Helps staff keep all stakeholders accurately informed and up to date."
-          ],
-          "url": "https://iamarasinghe96.github.io/AWHi/"
+          ]
         },
         {
           "title": "The Kids Clinic - Clinic Management System",
