@@ -497,34 +497,6 @@ window.CV_DATA = {
           "url": "https://civilaviationauthoritylk.github.io/drone-license-verification/"
         },
         {
-          "title": "Clinical Roster Management Tool",
-          "subtitle": "Healthcare · Workforce Management",
-          "meta": "Medicine department rosters, leave and shift swaps",
-          "bullets": [
-            "Web-based roster and leave planner for the medicine department of a regional health service.",
-            "Visual interface for rosters, leave and complex scheduling scenarios; doctors sync rosters to personal calendars and receive automatic change notifications.",
-            "Integrated automated shift exchange workflow removes manual back-and-forth. In discussion with senior management for rollout across the service's hospital campuses."
-          ]
-        },
-        {
-          "title": "Clinical Referral Letter Generator",
-          "subtitle": "Healthcare · Process Automation",
-          "meta": "Patient admissions and referral letters",
-          "bullets": [
-            "AI-powered patient admission database and referral letter generator for doctors at a regional health service.",
-            "Reduces manual inefficiency in patient management and addresses resource constraints in the department."
-          ]
-        },
-        {
-          "title": "Patient Information Centre",
-          "subtitle": "Healthcare · Patient Communication",
-          "meta": "Post-surgery patient guidance",
-          "bullets": [
-            "Patient information portal supporting post-surgery care and guidance for patients who have recently completed surgical procedures.",
-            "Helps staff keep all stakeholders accurately informed and up to date."
-          ]
-        },
-        {
           "title": "The Kids Clinic - Clinic Management System",
           "subtitle": "Healthcare · Offline-First Systems",
           "meta": "Built with healthcare staff, consultants and patients",
