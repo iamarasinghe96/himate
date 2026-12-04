@@ -230,6 +230,7 @@
     .about-btn { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
     .certificates-btn { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
     .cv-btn { background: linear-gradient(135deg, #14b8a6 0%, #0f766e 100%); }
+    .company-btn { background: linear-gradient(135deg, #65a30d 0%, #3f6212 100%); }
 
     /* Expanded Section Styles */
     .expanded-section {
@@ -1175,6 +1176,7 @@
     .button-with-section:nth-child(5) { animation: buttonEntrance 0.55s 0.82s cubic-bezier(0.22, 1, 0.36, 1) both; }
     .button-with-section:nth-child(6) { animation: buttonEntrance 0.55s 0.90s cubic-bezier(0.22, 1, 0.36, 1) both; }
     .button-with-section:nth-child(7) { animation: buttonEntrance 0.55s 0.98s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .button-with-section:nth-child(8) { animation: buttonEntrance 0.55s 1.06s cubic-bezier(0.22, 1, 0.36, 1) both; }
 
     /* ── Expanded section reveal ── */
     @keyframes sectionReveal {
@@ -1216,6 +1218,7 @@
     .about-btn:hover       { box-shadow: 0 8px 24px rgba(245, 158, 11, 0.45);  }
     .certificates-btn:hover{ box-shadow: 0 8px 24px rgba(16, 185, 129, 0.45);  }
     .cv-btn:hover          { box-shadow: 0 8px 24px rgba(20, 184, 166, 0.45);  }
+    .company-btn:hover     { box-shadow: 0 8px 24px rgba(101, 163, 13, 0.45);  }
 
     /* ── Skill item hover fill ── */
     .skill-item {
@@ -1424,6 +1427,19 @@
     <div class="content">
       <!-- Action Buttons with Sections -->
       <div class="buttons-section">
+        <!-- Company Website Button -->
+        <div class="button-with-section">
+          <a class="action-button company-btn sticky-top" id="companyBtn"
+             href="https://gaiasymbiosis.com" target="_blank" rel="noopener"
+             aria-label="Visit the Gaia Symbiosis website (opens in a new tab)">
+            <div class="button-content">
+              <svg class="button-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95c-.32-1.25-.78-2.45-1.38-3.56 1.84.63 3.37 1.91 4.33 3.56zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2 0 .68.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56-1.84-.63-3.37-1.9-4.33-3.56zm2.95-8H5.08c.96-1.66 2.49-2.93 4.33-3.56C8.81 5.55 8.35 6.75 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2 0-.68.07-1.35.16-2h4.68c.09.65.16 1.32.16 2 0 .68-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95c-.96 1.65-2.49 2.93-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2 0-.68-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
+              <span>Visit Company Website</span>
+            </div>
+            <svg class="button-chevron" style="transform: rotate(-90deg);" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+          </a>
+        </div>
+
         <!-- About Me Button & Section -->
         <div class="button-with-section">
           <button class="action-button about-btn sticky-top" id="aboutBtn" data-button-id="about">
@@ -1615,6 +1631,7 @@
         phone: '+61 484 920 892',
         email: 'iamarasinghe96@gmail.com',
         cvUrl: './cv/',   // full web CV - view online, download as PDF or Markdown
+        companyUrl: 'https://gaiasymbiosis.com',   // Gaia Symbiosis, opens in a new tab
         linkedinUrl: 'https://www.linkedin.com/in/indika96/',
         youtubeIntroUrl: 'https://youtube.com/shorts/ks440KY_VNc?feature=share',  // Replace with your YouTube Shorts URL
       },
@@ -2312,6 +2329,7 @@ If my experience or skills can be of value, I’d be happy to connect. I’m ope
     // The CV now lives at /cv/ as a full web page that is also downloadable
     // (PDF via the browser print dialog, plus a Markdown export).
     document.getElementById('viewCvBtn').href = CONFIG.personalInfo.cvUrl;
+    document.getElementById('companyBtn').href = CONFIG.personalInfo.companyUrl;
 
     // Section toggling
     document.getElementById('contactBtn').onclick = () => toggleSection('contact');
